@@ -41,18 +41,6 @@ STEP and STL models for enclosure and mechanical design.
 Rust G-code parsing and CNC toolpath simulation.
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/Amirmobash/CableMarker-Pro"><img src="https://raw.githubusercontent.com/Amirmobash/CableMarker-Pro/main/docs/images/esp32-laser-cable-marker-engineering-concept.svg" alt="CableMarker Pro: ESP32 laser measurement and servo-driven cable marking. Concept engineering illustration." width="100%" /></a><br />
-<strong><a href="https://github.com/Amirmobash/CableMarker-Pro">CableMarker Pro</a></strong><br />
-ESP32 laser measurement and servo-driven cable marking.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/Amirmobash/CableCarousel"><img src="https://raw.githubusercontent.com/Amirmobash/CableCarousel/main/docs/images/cable-carousel-ten-reel-arduino-stepper-gui.svg" alt="CableCarousel: Ten-position cable reel selector with Python and Arduino. Concept engineering illustration." width="100%" /></a><br />
-<strong><a href="https://github.com/Amirmobash/CableCarousel">CableCarousel</a></strong><br />
-Ten-position cable reel selector with Python and Arduino.
-</td>
-<td width="50%" valign="top" align="center">
 <a href="https://github.com/Amirmobash/ForkliftAIDistanceAlert"><img src="https://raw.githubusercontent.com/Amirmobash/ForkliftAIDistanceAlert/main/docs/images/forklift-camera-pedestrian-distance-vision.svg" alt="Forklift AI Distance Alert: Experimental computer-vision proximity assistance. Concept engineering illustration." width="100%" /></a><br />
 <strong><a href="https://github.com/Amirmobash/ForkliftAIDistanceAlert">Forklift AI Distance Alert</a></strong><br />
 Experimental computer-vision proximity assistance.
@@ -65,34 +53,30 @@ Experimental computer-vision proximity assistance.
 LVGL touch UI, pulse counting and motor control.
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/Amirmobash/fiber-optic-tester"><img src="https://raw.githubusercontent.com/Amirmobash/fiber-optic-tester/main/docs/images/arduino-dual-channel-optical-continuity-tester.svg" alt="Dual-channel Optical Tester: Arduino LED/LDR continuity tests with an OLED readout. Concept engineering illustration." width="100%" /></a><br />
-<strong><a href="https://github.com/Amirmobash/fiber-optic-tester">Dual-channel Optical Tester</a></strong><br />
-Arduino LED/LDR continuity tests with an OLED readout.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
 <a href="https://github.com/Amirmobash/KabelInspektor_Live"><img src="https://raw.githubusercontent.com/Amirmobash/KabelInspektor_Live/main/docs/images/opencv-live-cable-defect-width-inspection.svg" alt="KabelInspektor Live: OpenCV webcam-based wire and cable inspection. Concept engineering illustration." width="100%" /></a><br />
 <strong><a href="https://github.com/Amirmobash/KabelInspektor_Live">KabelInspektor Live</a></strong><br />
 OpenCV webcam-based wire and cable inspection.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/Amirmobash/industrial-process-insights"><img src="https://raw.githubusercontent.com/Amirmobash/industrial-process-insights/main/docs/images/industrial-kmeans-clustering-sensor-event-chart.svg" alt="Industrial Process Insights: K-means sensor data analysis and event timelines. Concept engineering illustration." width="100%" /></a><br />
 <strong><a href="https://github.com/Amirmobash/industrial-process-insights">Industrial Process Insights</a></strong><br />
 K-means sensor data analysis and event timelines.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/Amirmobash/Smart-RFID-Door-Lock-System"><img src="https://raw.githubusercontent.com/Amirmobash/Smart-RFID-Door-Lock-System/main/docs/images/raspberry-pi-doorlockd-rfid-client-system.svg" alt="Smart RFID Door Lock Client: Python and Raspberry Pi access-control client concept. Concept engineering illustration." width="100%" /></a><br />
 <strong><a href="https://github.com/Amirmobash/Smart-RFID-Door-Lock-System">Smart RFID Door Lock Client</a></strong><br />
 Python and Raspberry Pi access-control client concept.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/Amirmobash/Sunton_7inch_LVGL"><img src="https://raw.githubusercontent.com/Amirmobash/Sunton_7inch_LVGL/main/docs/images/sunton-esp32-s3-lvgl-7inch-rgb-touch.svg" alt="Sunton ESP32-S3 LVGL Display: 7-inch RGB capacitive-touch display development. Concept engineering illustration." width="100%" /></a><br />
 <strong><a href="https://github.com/Amirmobash/Sunton_7inch_LVGL">Sunton ESP32-S3 LVGL Display</a></strong><br />
 7-inch RGB capacitive-touch display development.
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -125,28 +109,23 @@ The following illustrations are **project-specific concept visuals**, not photog
 </details>
 
 <details>
-<summary><strong>Embedded systems, control & displays — 10 projects</strong></summary>
+<summary><strong>Embedded systems, control & displays — 9 projects</strong></summary>
 
 <table>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/ESP32-C3-Idea-Beacon"><img src="https://raw.githubusercontent.com/Amirmobash/ESP32-C3-Idea-Beacon/main/docs/images/esp32-c3-wifi-ble-oled-idea-beacon.svg" alt="ESP32-C3 Idea Beacon: Local Wi-Fi idea portal, BLE and OLED. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/ESP32-C3-Idea-Beacon">ESP32-C3 Idea Beacon</a></strong></td>
-<td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/esp32-tft-joystick-pressure-automation"><img src="https://raw.githubusercontent.com/Amirmobash/esp32-tft-joystick-pressure-automation/main/docs/images/esp32-ili9341-joystick-pressure-relay-control.svg" alt="ESP32 Pressure Automation: ILI9341 TFT, joystick, pressure and relay control. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/esp32-tft-joystick-pressure-automation">ESP32 Pressure Automation</a></strong></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/ILI9341_SoftSPI_DE"><img src="https://raw.githubusercontent.com/Amirmobash/ILI9341_SoftSPI_DE/main/docs/images/arduino-mega-ili9341-softspi-display.svg" alt="ILI9341 SoftSPI — Arduino Mega: Color TFT display wiring and SPI example. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/ILI9341_SoftSPI_DE">ILI9341 SoftSPI — Arduino Mega</a></strong></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/arduino-ili9341-mega-software-spi-demo"><img src="https://raw.githubusercontent.com/Amirmobash/arduino-ili9341-mega-software-spi-demo/main/docs/images/arduino-mega-2560-ili9341-software-spi-tft.svg" alt="Arduino Mega Software SPI Demo: Adafruit ILI9341 graphics with software SPI. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/arduino-ili9341-mega-software-spi-demo">Arduino Mega Software SPI Demo</a></strong></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/arduino-ili9341-mega-software-spi-demo"><img src="https://raw.githubusercontent.com/Amirmobash/arduino-ili9341-mega-software-spi-demo/main/docs/images/arduino-mega-2560-ili9341-software-spi-tft.svg" alt="Arduino Mega Software SPI Demo: Adafruit ILI9341 graphics with software SPI. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/arduino-ili9341-mega-software-spi-demo">Arduino Mega Software SPI Demo</a></strong></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/Receiver_ESP8266"><img src="https://raw.githubusercontent.com/Amirmobash/Receiver_ESP8266/main/docs/images/esp8266-oled-wifi-laser-distance-receiver.svg" alt="ESP8266 Laser Distance Receiver: Wi-Fi distance receiver with SSD1306 OLED. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/Receiver_ESP8266">ESP8266 Laser Distance Receiver</a></strong></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/bidirectional-counter"><img src="https://raw.githubusercontent.com/Amirmobash/bidirectional-counter/main/docs/images/arduino-bidirectional-ir-lcd-eeprom-counter.svg" alt="Bidirectional IR Counter: Two-direction infrared counting with LCD and EEPROM. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/bidirectional-counter">Bidirectional IR Counter</a></strong></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/Bidirectional-Visitor-Counter"><img src="https://raw.githubusercontent.com/Amirmobash/Bidirectional-Visitor-Counter/main/docs/images/arduino-two-way-visitor-counter-lcd.svg" alt="Arduino Visitor Counter: Entry/exit people counting with Arduino and LCD. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/Bidirectional-Visitor-Counter">Arduino Visitor Counter</a></strong></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/Bidirectional-Visitor-Counter"><img src="https://raw.githubusercontent.com/Amirmobash/Bidirectional-Visitor-Counter/main/docs/images/arduino-two-way-visitor-counter-lcd.svg" alt="Arduino Visitor Counter: Entry/exit people counting with Arduino and LCD. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/Bidirectional-Visitor-Counter">Arduino Visitor Counter</a></strong></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/ketten_zahler"><img src="https://raw.githubusercontent.com/Amirmobash/ketten_zahler/main/docs/images/arduino-oled-visitor-counter-light-relay.svg" alt="OLED Visitor Counter: Entry/exit counting with OLED and light relay. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/ketten_zahler">OLED Visitor Counter</a></strong></td>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/Locker-System"><img src="https://raw.githubusercontent.com/Amirmobash/Locker-System/main/docs/images/esp8266-rfid-locker-relay-rtc-access.svg" alt="ESP8266 RFID Locker: Prototype RFID access, RTC logs and relays. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/Locker-System">ESP8266 RFID Locker</a></strong></td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top"><a href="https://github.com/Amirmobash/RGB-Code-Arduino"><img src="https://raw.githubusercontent.com/Amirmobash/RGB-Code-Arduino/main/docs/images/arduino-rgb-light-up-fiber-optic-wearable.svg" alt="Fiber Optic LED Costume: Arduino RGB wearable lighting and optical fibers. Concept project image." width="100%"/></a><br/><strong><a href="https://github.com/Amirmobash/RGB-Code-Arduino">Fiber Optic LED Costume</a></strong></td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -198,7 +177,7 @@ The following illustrations are **project-specific concept visuals**, not photog
 
 </details>
 
-**Other repositories with original images and documentation:** [RFID-Kommunikation](https://github.com/Amirmobash/RFID-Kommunikation) · [Sub-D-Tester](https://github.com/Amirmobash/Sub-D-Tester) · [Automatischer Cat6-Netzwerkkabelglätter](https://github.com/Amirmobash/Automatischer-Cat6-Netzwerkkabelglatter) · [CheezCut](https://github.com/Amirmobash/cheezcut.com) · [MailSignal](https://github.com/Amirmobash/mailsignal) · [Stepcraft CAD files](https://github.com/Amirmobash/stepcraft-) · [SkyWatch Track](https://github.com/Amirmobash/SkyWatch-Track) · [All repositories](https://github.com/Amirmobash?tab=repositories)
+**Other repositories with original images and documentation:** [RFID-Kommunikation](https://github.com/Amirmobash/RFID-Kommunikation) · [Sub-D-Tester](https://github.com/Amirmobash/Sub-D-Tester) · [CheezCut](https://github.com/Amirmobash/cheezcut.com) · [MailSignal](https://github.com/Amirmobash/mailsignal) · [Stepcraft CAD files](https://github.com/Amirmobash/stepcraft-) · [SkyWatch Track](https://github.com/Amirmobash/SkyWatch-Track) · [All repositories](https://github.com/Amirmobash?tab=repositories)
 
 ## Recognition & publications
 

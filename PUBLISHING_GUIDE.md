@@ -6,7 +6,7 @@
 - `PORTFOLIO_FULL.md`: the original README preserved without editing (plus a comment indicating preservation).
 - `assets/*.svg`: original vector illustrations made for this profile, including the header and four project-specific visual cards.
 
-**Actual project images:** the new README also links directly to the existing `lrox .PNG` in the `LROX-STEP` repository and `Braun.png` in `CableCarousel`. The other project thumbnails are **illustrations**, not photographs of the hardware.
+**Actual project images:** the new README also links directly to the existing `lrox .PNG` in the `LROX-STEP` repository. The other project thumbnails are **illustrations**, not photographs of the hardware.
 
 ## Installation via Git
 
@@ -25,6 +25,6 @@ git push -u origin profile-bilingual-visual-refresh
 
 ## راهنمای فارسی
 
-فایل اصلی README با نسخه جدید جایگزین می‌شود، اما متن کامل قبلی در `PORTFOLIO_FULL.md` باقی می‌ماند. برای ایمنی ابتدا یک Branch جدید ایجاد کنید، فایل‌ها را کپی کنید و سپس Pull Request بسازید. تصاویر SVG ساخته‌شده برای نمایش پروژه‌ها هستند؛ دو تصویر LROX و CableCarousel از فایل‌های موجود خود پروژه‌ها لینک شده‌اند.
+فایل اصلی README با نسخه جدید جایگزین می‌شود، اما متن کامل قبلی در `PORTFOLIO_FULL.md` باقی می‌ماند. برای ایمنی ابتدا یک Branch جدید ایجاد کنید، فایل‌ها را کپی کنید و سپس Pull Request بسازید. تصاویر SVG ساخته‌شده برای نمایش پروژه‌ها هستند؛ تصویر LROX از فایل موجود خود پروژه لینک شده است.
 
 > Note: The connected GitHub integration returned `403 Resource not accessible by integration` when creating a branch, so nothing was automatically uploaded or changed on GitHub.

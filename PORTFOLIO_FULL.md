@@ -73,15 +73,6 @@ Ich veröffentliche ausgewählte Projekte, CAD-Referenzmodelle und Lernmateriali
 **Topics:** Smart Manufacturing · Industrial Software · Tool Management · HMI  
 **Repository:** [Werkzeugschrank](https://github.com/Amirmobash/Werkzeugschrank)
 
-### CableCarousel — Python Desktop Interface / Kabelrollen-Verwaltung
-
-**EN:** A Python/CustomTkinter desktop interface for interacting with cable-reel or cable-spool selection and management concepts.
-
-**DE:** Eine grafische Python-/CustomTkinter-Oberfläche zur Auswahl und Verwaltung von Kabelrollen und Spulen.
-
-**Stack:** Python · CustomTkinter · UI  
-**Repository:** [CableCarousel](https://github.com/Amirmobash/CableCarousel)
-
 ### Bidirectional Counter — Arduino & Sensors / Bidirektionaler Zähler
 
 **EN:** A sensor-based Arduino counter for distinguishing movement direction and displaying count information on an I2C LCD.
